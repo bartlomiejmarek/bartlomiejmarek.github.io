@@ -47,7 +47,3 @@ url_video: ''
 projects: []
 slides: ""
 ---
-
-{{< callout note >}}
-**AAAI 2027 — Main Track**
-{{< /callout >}}

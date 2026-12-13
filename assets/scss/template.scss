@@ -774,6 +774,13 @@ button.filter-button,
   color: #333 !important;
 }
 
+.pub-equal-contrib {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 0.8rem;
+  color: #404040;
+  font-family: $xp-font;
+}
+
 // List cards: summary (TL;DR) slightly emphasized over truncated abstracts
 .stream-item .article-style {
   font-size: 0.9rem;

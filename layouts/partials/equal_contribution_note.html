@@ -1,0 +1,10 @@
+{{/* Show when any author name includes a trailing asterisk. */}}
+{{ $has_equal := false }}
+{{ range .Params.authors }}
+  {{ if in . "*" }}
+    {{ $has_equal = true }}
+  {{ end }}
+{{ end }}
+{{ if $has_equal }}
+<p class="pub-equal-contrib"><sup>*</sup> Equal contribution</p>
+{{ end }}
