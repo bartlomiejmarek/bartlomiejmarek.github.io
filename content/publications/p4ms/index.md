@@ -1,8 +1,8 @@
 ---
 title: "P4Ms: Privacy Measurements for Multistage and Multimodal Models"
 authors:
-- Bartłomiej Marek
-- Antoni Kowalczuk
+- Bartłomiej Marek*
+- Antoni Kowalczuk8
 - Om Thakkar
 - Adam Dziedzic
 - Franziska Boenisch

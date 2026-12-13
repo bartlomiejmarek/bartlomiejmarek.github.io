@@ -1,8 +1,8 @@
 ---
 title: "Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models"
 authors:
-- Bartłomiej Marek
-- Lorenzo Rossi
+- Bartłomiej Marek*
+- Lorenzo Rossi*
 - Vincent Hanke
 - Xun Wang
 - Michael Backes
