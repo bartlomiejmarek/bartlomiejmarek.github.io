@@ -578,6 +578,28 @@ button.filter-button,
   }
 }
 
+// Keep task buttons inline on the bottom bar. Theme CSS below 992px
+// positions .navbar-collapse absolute at top:50px (off-screen for a bottom taskbar).
+#navbar-main .navbar-collapse {
+  position: static !important;
+  display: flex !important;
+  flex-basis: auto;
+  flex-grow: 1;
+  min-width: 0;
+  width: auto;
+  height: 100%;
+  background: transparent !important;
+  text-align: left !important;
+}
+
+#navbar-main .main-menu-item .nav-item {
+  padding: 0 !important;
+}
+
+#navbar-main .main-menu-item .nav-item .nav-link {
+  padding: 0 10px !important;
+}
+
 .xp-tray {
   margin-left: auto;
   display: flex;
@@ -785,5 +807,10 @@ button.filter-button,
   .xp-start-btn {
     padding: 0 8px;
     font-size: 12px;
+  }
+
+  #navbar-main .main-menu-item .nav-item .nav-link {
+    padding: 0 6px !important;
+    font-size: 11px;
   }
 }
