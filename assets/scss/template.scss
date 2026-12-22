@@ -775,15 +775,105 @@ button.filter-button,
 }
 
 .pub-equal-contrib {
-  margin: 0.15rem 0 0.5rem;
-  font-size: 0.8rem;
+  display: block;
+  margin: 0.125rem 0 0.375rem;
+  font-size: unquote("max(12px, 0.625rem)");
+  line-height: 1.4;
   color: #404040;
-  font-family: $xp-font;
 }
 
 // List cards: summary (TL;DR) slightly emphasized over truncated abstracts
 .stream-item .article-style {
   font-size: 0.9rem;
+}
+
+// ---------------------------------------------------------------------------
+// Recent News (Internet Explorer 6 window)
+// ---------------------------------------------------------------------------
+
+.home-section.news-ie {
+  .container {
+    padding-top: 0;
+  }
+
+  .article-style,
+  .container p {
+    margin: 0;
+  }
+}
+
+.ie-chrome {
+  background: $xp-face;
+  border-bottom: 1px solid $xp-bevel-dark;
+}
+
+.ie-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 4px 6px 3px;
+}
+
+.ie-btn {
+  display: inline-block;
+  padding: 1px 7px 2px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: $xp-text;
+  background: $xp-face;
+  @include xp-bevel-out;
+}
+
+.ie-address-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px 5px;
+  min-width: 0;
+}
+
+.ie-address-label {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: $xp-text;
+}
+
+.ie-address {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 2px 6px;
+  font-size: 12px;
+  color: $xp-text;
+  background: #fff;
+  @include xp-bevel-in;
+}
+
+.news-ie .article-style ul,
+.news-ie ul {
+  margin: 0.5rem 0.75rem 0.25rem;
+  padding: 0.55rem 0.75rem 0.55rem 1.6rem;
+  background: #fff;
+  @include xp-bevel-in;
+}
+
+.news-ie li {
+  margin: 0.35rem 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 576px) {
+  .ie-address-label {
+    display: none;
+  }
+
+  .news-ie .article-style ul,
+  .news-ie ul {
+    margin-left: 0.4rem;
+    margin-right: 0.4rem;
+  }
 }
 
 // ---------------------------------------------------------------------------
