@@ -53,11 +53,6 @@ html {
   overscroll-behavior-y: none;
 }
 
-body:has(#xp-car) {
-  // Lane above Profile: on first load the News window reaches the taskbar.
-  padding-top: 40px !important;
-}
-
 body,
 body.dark,
 .page-wrapper {
@@ -887,7 +882,7 @@ button.filter-button,
 
 @keyframes xp-car-drive {
   from {
-    transform: translateX(-80px);
+    transform: translateX(-148px);
   }
   to {
     transform: translateX(100vw);
@@ -897,10 +892,10 @@ button.filter-button,
 .xp-car {
   position: fixed;
   left: 0;
-  top: 4px;
+  top: 2px;
   z-index: 2;
-  width: 72px;
-  height: 32px;
+  width: 140px;
+  height: 40px;
   pointer-events: none;
   animation: xp-car-drive 5s linear forwards;
 }
@@ -911,8 +906,7 @@ button.filter-button,
 
 @media (prefers-reduced-motion: reduce) {
   .xp-car {
-    left: auto;
-    right: 12px;
+    display: none;
     animation: none;
   }
 }
