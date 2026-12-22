@@ -141,3 +141,15 @@
   }
 })();
 </script>
+
+{{/* Homepage car: remove after the one drive-by. */}}
+<script>
+(function () {
+  var car = document.getElementById('xp-car');
+  if (!car) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  car.addEventListener('animationend', function () {
+    car.remove();
+  });
+})();
+</script>
